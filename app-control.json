@@ -3,5 +3,8 @@
   "message": "",
   "blocked": [],
   "buildings_off": [],
-  "restricted": {}
+  "restricted": {},
+  "access": [
+    {"who":"John","key":"4e96d98851a3356342b97dbce6223fff","buildings":["*"],"keys":{"B02":"tsfDGHsDj+gnTydp:RVIzP0M+MFrNOpU+bwiN5BsobxhKeJxux5M/YFLZFzxoU65XouLjVoqxSMa4GNcn","B100":"NR+nJNVNryMrmU9z:Pnwogl0y160Zi3h3eoPtpT5Rh1lOh55Awah8DIrm4CKlaGocA0ugGlDEdmKUIiA+","Scott":"OzRse0mV52HbLh1V:xY3muBizZGWXwqscstnDcV4czChj2JbULLntRskslvDZNSle+LcaOIEGCerqusH2","B03":"yLRDFbjoJAJpghPq:7LYbGa+fh8OhdvMmX5jSX49dePeUwnpFbfw43mzOVGXWrXdnHCTcKpOqidbIZh3e","B81":"5ByOH1vP2Ure2wTw:j+LqlWLKRBLejMsUFJ1H7VUhjxGK5/x+5Wx4rGietDr24rHNRyH4BIK9uBIpAYuU","B85":"snCjQvRMNKRyd6c+:jz35yU+ngpdOk1jAh2sglLjRjECDDQhWkX3Tobq0Vxvi6ThHCqrGQiTpCqCwNU0P"}}
+  ]
 }
