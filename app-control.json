@@ -5,6 +5,7 @@
   "buildings_off": [],
   "restricted": {},
   "access": [
-    {"who":"John","key":"4e96d98851a3356342b97dbce6223fff","buildings":["*"],"keys":{"B02":"tsfDGHsDj+gnTydp:RVIzP0M+MFrNOpU+bwiN5BsobxhKeJxux5M/YFLZFzxoU65XouLjVoqxSMa4GNcn","B100":"NR+nJNVNryMrmU9z:Pnwogl0y160Zi3h3eoPtpT5Rh1lOh55Awah8DIrm4CKlaGocA0ugGlDEdmKUIiA+","Scott":"OzRse0mV52HbLh1V:xY3muBizZGWXwqscstnDcV4czChj2JbULLntRskslvDZNSle+LcaOIEGCerqusH2","B03":"yLRDFbjoJAJpghPq:7LYbGa+fh8OhdvMmX5jSX49dePeUwnpFbfw43mzOVGXWrXdnHCTcKpOqidbIZh3e","B81":"5ByOH1vP2Ure2wTw:j+LqlWLKRBLejMsUFJ1H7VUhjxGK5/x+5Wx4rGietDr24rHNRyH4BIK9uBIpAYuU","B85":"snCjQvRMNKRyd6c+:jz35yU+ngpdOk1jAh2sglLjRjECDDQhWkX3Tobq0Vxvi6ThHCqrGQiTpCqCwNU0P"}}
-  ]
+    {"who":"John Sullivan","key":"4e96d98851a3356342b97dbce6223fff","buildings":["*"],"keys":{"B02":"kXAzr9jfAvRhlaJ4:s28tr7necpWwXtbXe9Ngpv+SjTpk0MCxENdCQ7T74+2Qlh+/sIqKIyFEa/tzxxxe","B100":"UWNJ8bwjA7LQ1CGZ:H9U4ZcFIzeAkw2KzI2d5W6qYo5QV6JawGra+4Fhx1AQ8xIFVMKJPverLMSLRyQP7","Scott":"vz/SQ1gTRSnZc18M:dpaoB/C6DsTDHi7k/+xY6bnSwY1QYGdL/T9HnnNYsgLnp7sWADzQZA1PhuJ7TzO6","B03":"FZ0Jm689RQ0hWIZO:5IcNgkb6chpaX5Ke4wuVpS3lE9WOX354tsjYLhC0/dl5VC63x4P4LCsRj0VscXvH","B81":"a6evb2pUnyfqnOL1:dxXuBno0VbV0UxabJMruyTkL/D4IHyT4FE0vxnBFM2OxVJO3ROS+rM6Leb750mZr","B85":"lIz4pNf9MnOvvraG:1XPUh3oSUmdgkbyniN+GJT+ZxJTeUc9qj8cdX5xFkDygbXSkUxmGpnfIBDogcMLq","B05":"Rjdbf2DqJyRoo+5i:NmDluYex/eKoE0ZE6XetNFjvS7YrNpD6+0Ck4jy20s8EiCd/xw9FAW2mtwH1nSYS"}}
+  ],
+  "open_keys": {}
 }
